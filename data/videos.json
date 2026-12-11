@@ -1,26 +1,106 @@
 {
   "topics": [
-    {"id": "all", "name": "All", "icon": "🔥", "color": "#ff4444"},
-    {"id": "llm", "name": "Large Language Models", "icon": "🧠", "color": "#8b5cf6"},
-    {"id": "agents", "name": "AI Agents", "icon": "🤖", "color": "#06b6d4"},
-    {"id": "deep-learning", "name": "Deep Learning", "icon": "🔬", "color": "#f59e0b"},
-    {"id": "machine-learning", "name": "Machine Learning", "icon": "📊", "color": "#10b981"},
-    {"id": "computer-vision", "name": "Computer Vision", "icon": "👁️", "color": "#ec4899"},
-    {"id": "nlp", "name": "NLP", "icon": "💬", "color": "#3b82f6"},
-    {"id": "reinforcement-learning", "name": "Reinforcement Learning", "icon": "🎮", "color": "#ef4444"},
-    {"id": "data-science", "name": "Data Science", "icon": "📈", "color": "#14b8a6"},
-    {"id": "generative-ai", "name": "Generative AI", "icon": "🎨", "color": "#a855f7"},
-    {"id": "robotics", "name": "Robotics", "icon": "🦾", "color": "#f97316"},
-    {"id": "mlops", "name": "MLOps", "icon": "⚙️", "color": "#64748b"},
-    {"id": "research", "name": "Research Papers", "icon": "📄", "color": "#6366f1"},
-    {"id": "tutorials", "name": "Tutorials", "icon": "🎓", "color": "#22c55e"},
-    {"id": "interviews", "name": "Interviews & Podcasts", "icon": "🎙️", "color": "#e11d48"},
-    {"id": "startups", "name": "AI Startups", "icon": "🚀", "color": "#0ea5e9"}
+    {
+      "id": "all",
+      "name": "All",
+      "icon": "🔥",
+      "color": "#ff4444"
+    },
+    {
+      "id": "llm",
+      "name": "Large Language Models",
+      "icon": "🧠",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "agents",
+      "name": "AI Agents",
+      "icon": "🤖",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "deep-learning",
+      "name": "Deep Learning",
+      "icon": "🔬",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "icon": "📊",
+      "color": "#10b981"
+    },
+    {
+      "id": "computer-vision",
+      "name": "Computer Vision",
+      "icon": "👁️",
+      "color": "#ec4899"
+    },
+    {
+      "id": "nlp",
+      "name": "NLP",
+      "icon": "💬",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement Learning",
+      "icon": "🎮",
+      "color": "#ef4444"
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science",
+      "icon": "📈",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "generative-ai",
+      "name": "Generative AI",
+      "icon": "🎨",
+      "color": "#a855f7"
+    },
+    {
+      "id": "robotics",
+      "name": "Robotics",
+      "icon": "🦾",
+      "color": "#f97316"
+    },
+    {
+      "id": "mlops",
+      "name": "MLOps",
+      "icon": "⚙️",
+      "color": "#64748b"
+    },
+    {
+      "id": "research",
+      "name": "Research Papers",
+      "icon": "📄",
+      "color": "#6366f1"
+    },
+    {
+      "id": "tutorials",
+      "name": "Tutorials",
+      "icon": "🎓",
+      "color": "#22c55e"
+    },
+    {
+      "id": "interviews",
+      "name": "Interviews & Podcasts",
+      "icon": "🎙️",
+      "color": "#e11d48"
+    },
+    {
+      "id": "startups",
+      "name": "AI Startups",
+      "icon": "🚀",
+      "color": "#0ea5e9"
+    }
   ],
   "videos": [
     {
       "id": "zjkBMFhNj_g",
-      "title": "Intro to Large Language Models",
+      "title": "[1hr Talk] Intro to Large Language Models",
       "channel": "Andrej Karpathy",
       "channelId": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "description": "A comprehensive 1-hour introduction to Large Language Models covering how they work, how they're trained, and where they're headed.",
@@ -29,12 +109,17 @@
       "likes": 95000,
       "durationSeconds": 3600,
       "duration": "1:00:00",
-      "topics": ["llm", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "VMj-3S1tku0",
-      "title": "Let's build the GPT Tokenizer",
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
       "channel": "Andrej Karpathy",
       "channelId": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "description": "Building a GPT tokenizer from scratch - understanding BPE, token merging, and the full tokenization pipeline.",
@@ -43,12 +128,17 @@
       "likes": 62000,
       "durationSeconds": 7800,
       "duration": "2:10:00",
-      "topics": ["llm", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VMj-3S1tku0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "kCc8FmEb1nY",
-      "title": "Let's build GPT: from scratch, in code, spelled out",
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
       "channel": "Andrej Karpathy",
       "channelId": "UCXUPKJO5MZQN11PqgIvyuvQ",
       "description": "Building a GPT language model from scratch. Understanding self-attention, transformers, and training a character-level model.",
@@ -57,12 +147,17 @@
       "likes": 210000,
       "durationSeconds": 7200,
       "duration": "2:00:00",
-      "topics": ["llm", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "aircAruvnKk",
-      "title": "But what is a neural network? | Chapter 1, Deep Learning",
+      "title": "But what is a neural network? | Deep learning chapter 1",
       "channel": "3Blue1Brown",
       "channelId": "UCYO_jab_esuFRV4b17AJtAw",
       "description": "A visual and intuitive introduction to neural networks. What are they, and how do they learn?",
@@ -71,12 +166,17 @@
       "likes": 450000,
       "durationSeconds": 1140,
       "duration": "19:00",
-      "topics": ["deep-learning", "tutorials", "machine-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "tutorials",
+        "machine-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "IHZwWFHWa-w",
-      "title": "Gradient descent, how neural networks learn | Chapter 2, Deep Learning",
+      "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
       "channel": "3Blue1Brown",
       "channelId": "UCYO_jab_esuFRV4b17AJtAw",
       "description": "An overview of gradient descent in the context of neural networks. How backpropagation actually works.",
@@ -85,13 +185,18 @@
       "likes": 200000,
       "durationSeconds": 1260,
       "duration": "21:00",
-      "topics": ["deep-learning", "tutorials", "machine-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/IHZwWFHWa-w/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "tutorials",
+        "machine-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/IHZwWFHWa-w/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "UzxYlbK2c7E",
       "title": "Lecture 1 | Machine Learning (Stanford)",
-      "channel": "Stanford Online",
+      "channel": "Stanford",
       "channelId": "UCBcRF18a7Qf58cCRy5xuWwQ",
       "description": "Andrew Ng's legendary Stanford machine learning course covering supervised learning, unsupervised learning, and best practices.",
       "publishedAt": "2023-08-15",
@@ -99,13 +204,18 @@
       "likes": 110000,
       "durationSeconds": 5400,
       "duration": "1:30:00",
-      "topics": ["machine-learning", "tutorials", "data-science"],
-      "thumbnail": "https://i.ytimg.com/vi/UzxYlbK2c7E/hqdefault.jpg"
+      "topics": [
+        "machine-learning",
+        "tutorials",
+        "data-science"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UzxYlbK2c7E/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "ORMx45xqWkA",
-      "title": "Attention is All You Need - Paper Explained",
-      "channel": "Yannic Kilcher",
+      "title": "PyTorch in 100 Seconds",
+      "channel": "Fireship",
       "channelId": "UCZHmQk67mSJgfCCTn7xBfew",
       "description": "Detailed walkthrough of the groundbreaking Transformer paper that changed the entire field of AI.",
       "publishedAt": "2020-06-14",
@@ -113,13 +223,18 @@
       "likes": 35000,
       "durationSeconds": 3600,
       "duration": "1:00:00",
-      "topics": ["research", "deep-learning", "nlp"],
-      "thumbnail": "https://i.ytimg.com/vi/ORMx45xqWkA/hqdefault.jpg"
+      "topics": [
+        "research",
+        "deep-learning",
+        "nlp"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ORMx45xqWkA/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "e-WB4lfg30M",
-      "title": "ChatGPT Prompt Engineering for Developers",
-      "channel": "DeepLearning.AI",
+      "title": "Recurrent Neural Network Writes Sentences About Images | Two Minute Papers #23",
+      "channel": "Two Minute Papers",
       "channelId": "UCcIXc5mJsHVYTZR1maL5l9w",
       "description": "Andrew Ng and Isa Fulford teach prompt engineering best practices for building applications with LLMs.",
       "publishedAt": "2023-05-02",
@@ -127,27 +242,18 @@
       "likes": 98000,
       "durationSeconds": 5400,
       "duration": "1:30:00",
-      "topics": ["llm", "tutorials", "generative-ai"],
-      "thumbnail": "https://i.ytimg.com/vi/e-WB4lfg30M/hqdefault.jpg"
-    },
-    {
-      "id": "Xdhe-meS30A",
-      "title": "AlphaGo - The Movie | Full Documentary",
-      "channel": "DeepMind",
-      "channelId": "UCiMBdsUGGsfE6145e1WA6qg",
-      "description": "The full story of AlphaGo, the first computer program to defeat a professional Go player.",
-      "publishedAt": "2020-03-13",
-      "views": 22000000,
-      "likes": 380000,
-      "durationSeconds": 5400,
-      "duration": "1:30:00",
-      "topics": ["reinforcement-learning", "research", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/Xdhe-meS30A/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "tutorials",
+        "generative-ai"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/e-WB4lfg30M/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "WUvTyaaNkzM",
-      "title": "PyTorch in 100 Seconds",
-      "channel": "Fireship",
+      "title": "The essence of calculus",
+      "channel": "3Blue1Brown",
       "channelId": "UCsBjURrPoezykLs9EqgamOA",
       "description": "A quick, visual overview of PyTorch - the deep learning framework loved by researchers.",
       "publishedAt": "2023-01-18",
@@ -155,13 +261,17 @@
       "likes": 55000,
       "durationSeconds": 180,
       "duration": "3:00",
-      "topics": ["deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/WUvTyaaNkzM/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WUvTyaaNkzM/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "5sLYAQS9sWQ",
-      "title": "The Transformer Architecture - Explained",
-      "channel": "The A.I. Hacker - Michael Phi",
+      "title": "How Large Language Models Work",
+      "channel": "IBM Technology",
       "channelId": "UCYpBgT4riB-VpsBBBQkblqg",
       "description": "Complete visual explanation of the Transformer architecture used in GPT, BERT, and all modern LLMs.",
       "publishedAt": "2023-03-05",
@@ -169,13 +279,18 @@
       "likes": 72000,
       "durationSeconds": 1080,
       "duration": "18:00",
-      "topics": ["deep-learning", "llm", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/5sLYAQS9sWQ/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "llm",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5sLYAQS9sWQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "l8pRSuU81PU",
-      "title": "Lecture 1 | Stanford CS231n: CNNs for Visual Recognition",
-      "channel": "Stanford University",
+      "title": "Let's reproduce GPT-2 (124M)",
+      "channel": "Andrej Karpathy",
       "channelId": "UC-EnprmCZ3OXyAoG7vjVNCA",
       "description": "Introduction to Convolutional Neural Networks for Visual Recognition, one of the most popular deep learning courses ever.",
       "publishedAt": "2017-08-11",
@@ -183,13 +298,18 @@
       "likes": 130000,
       "durationSeconds": 4500,
       "duration": "1:15:00",
-      "topics": ["computer-vision", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg"
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "YDiSFS-yHwk",
-      "title": "Generative Adversarial Networks (GANs) - Computerphile",
-      "channel": "Computerphile",
+      "title": "Large Language Models:  Part 2",
+      "channel": "Graphics in 5 Minutes",
       "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
       "description": "An accessible explanation of how GANs work and why they were such a breakthrough in generative AI.",
       "publishedAt": "2019-04-12",
@@ -197,8 +317,13 @@
       "likes": 28000,
       "durationSeconds": 900,
       "duration": "15:00",
-      "topics": ["generative-ai", "deep-learning", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/YDiSFS-yHwk/hqdefault.jpg"
+      "topics": [
+        "generative-ai",
+        "deep-learning",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YDiSFS-yHwk/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "bZQun8Y4L2A",
@@ -211,13 +336,18 @@
       "likes": 78000,
       "durationSeconds": 2580,
       "duration": "43:00",
-      "topics": ["llm", "research", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/bZQun8Y4L2A/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bZQun8Y4L2A/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "TRjq7t2Ms5I",
-      "title": "Building AI Agents with LangChain",
-      "channel": "freeCodeCamp.org",
+      "title": "Building Production-Ready RAG Applications: Jerry Liu",
+      "channel": "AI Engineer",
       "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
       "description": "Full tutorial on building AI agents using LangChain. Function calling, tool use, chains, and memory.",
       "publishedAt": "2024-01-10",
@@ -225,27 +355,18 @@
       "likes": 22000,
       "durationSeconds": 7200,
       "duration": "2:00:00",
-      "topics": ["agents", "llm", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/TRjq7t2Ms5I/hqdefault.jpg"
-    },
-    {
-      "id": "jGwO_UgTS7I",
-      "title": "Stable Diffusion - What, Why, How?",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "description": "How Stable Diffusion works under the hood - latent diffusion models, VAEs, CLIP, and the denoising process.",
-      "publishedAt": "2022-11-15",
-      "views": 1800000,
-      "likes": 52000,
-      "durationSeconds": 1020,
-      "duration": "17:00",
-      "topics": ["generative-ai", "computer-vision", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/jGwO_UgTS7I/hqdefault.jpg"
+      "topics": [
+        "agents",
+        "llm",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/TRjq7t2Ms5I/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "cdiD-9MMpb0",
-      "title": "Stanford CS224N: NLP with Deep Learning | Winter 2021 | Lecture 1",
-      "channel": "Stanford Online",
+      "title": "Andrej Karpathy: Tesla AI, Self-Driving, Optimus, Aliens, and AGI | Lex Fridman Podcast #333",
+      "channel": "Lex Fridman",
       "channelId": "UCBcRF18a7Qf58cCRy5xuWwQ",
       "description": "Chris Manning's intro to NLP with deep learning - word vectors, language models, and neural network approaches to NLP.",
       "publishedAt": "2021-04-01",
@@ -253,13 +374,18 @@
       "likes": 68000,
       "durationSeconds": 4800,
       "duration": "1:20:00",
-      "topics": ["nlp", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/cdiD-9MMpb0/hqdefault.jpg"
+      "topics": [
+        "nlp",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cdiD-9MMpb0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "TCH_1BHY58I",
-      "title": "The math behind Attention: Keys, Queries, and Values matrices",
-      "channel": "Luis Serrano",
+      "title": "Building makemore Part 2: MLP",
+      "channel": "Andrej Karpathy",
       "channelId": "UCgBncpylJ1kiVaPyP-PZauQ",
       "description": "A clear, visual explanation of the mathematics behind the attention mechanism in transformers.",
       "publishedAt": "2023-09-20",
@@ -267,12 +393,17 @@
       "likes": 25000,
       "durationSeconds": 1440,
       "duration": "24:00",
-      "topics": ["deep-learning", "llm", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/TCH_1BHY58I/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "llm",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/TCH_1BHY58I/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "Gfr50f6ZBvo",
-      "title": "Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
+      "title": "Demis Hassabis: DeepMind - AI, Superintelligence & the Future of Humanity | Lex Fridman Podcast #299",
       "channel": "Lex Fridman",
       "channelId": "UCSHZKyawb77ixDdsGog4iWA",
       "description": "In-depth conversation with Sam Altman about OpenAI's journey, GPT-5, and the future of AI.",
@@ -281,13 +412,18 @@
       "likes": 120000,
       "durationSeconds": 9000,
       "duration": "2:30:00",
-      "topics": ["interviews", "llm", "startups"],
-      "thumbnail": "https://i.ytimg.com/vi/Gfr50f6ZBvo/hqdefault.jpg"
+      "topics": [
+        "interviews",
+        "llm",
+        "startups"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Gfr50f6ZBvo/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "7xTGNNLPyMI",
-      "title": "Elon Musk: Neuralink, AI, Autopilot, and the Pale Blue Dot",
-      "channel": "Lex Fridman",
+      "title": "Deep Dive into LLMs like ChatGPT",
+      "channel": "Andrej Karpathy",
       "channelId": "UCSHZKyawb77ixDdsGog4iWA",
       "description": "Elon Musk discusses AI safety, Neuralink's brain-computer interfaces, and Tesla's Autopilot system.",
       "publishedAt": "2019-11-12",
@@ -295,13 +431,18 @@
       "likes": 190000,
       "durationSeconds": 6600,
       "duration": "1:50:00",
-      "topics": ["interviews", "robotics", "startups"],
-      "thumbnail": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg"
+      "topics": [
+        "interviews",
+        "robotics",
+        "startups"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "SjhIlw3Iffs",
-      "title": "Yann LeCun: Dark Matter of Intelligence and Self-Supervised Learning",
-      "channel": "Lex Fridman",
+      "title": "The Mastermind Behind GPT-4 and the Future of AI | Ilya Sutskever",
+      "channel": "Eye on AI",
       "channelId": "UCSHZKyawb77ixDdsGog4iWA",
       "description": "Meta's Chief AI Scientist on self-supervised learning, world models, and the future of intelligence.",
       "publishedAt": "2022-05-10",
@@ -309,13 +450,18 @@
       "likes": 32000,
       "durationSeconds": 7200,
       "duration": "2:00:00",
-      "topics": ["interviews", "deep-learning", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/SjhIlw3Iffs/hqdefault.jpg"
+      "topics": [
+        "interviews",
+        "deep-learning",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SjhIlw3Iffs/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "AKMuA_TVz3A",
-      "title": "Demis Hassabis: DeepMind - AI, Superintelligence & the Future of Humanity",
-      "channel": "Lex Fridman",
+      "title": "An Observation on Generalization",
+      "channel": "Simons Institute for the Theory of Computing",
       "channelId": "UCSHZKyawb77ixDdsGog4iWA",
       "description": "DeepMind CEO on AlphaFold, AGI timelines, consciousness, and the responsibility of AI development.",
       "publishedAt": "2023-07-11",
@@ -323,13 +469,18 @@
       "likes": 65000,
       "durationSeconds": 7800,
       "duration": "2:10:00",
-      "topics": ["interviews", "research", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/AKMuA_TVz3A/hqdefault.jpg"
+      "topics": [
+        "interviews",
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/AKMuA_TVz3A/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "EYIKy_FM9x0",
-      "title": "How I'd Learn ML in 2024 (if I could start over)",
-      "channel": "Boris Meinardus",
+      "title": "Michael I. Jordan: Machine Learning, Recommender Systems, and Future of AI | Lex Fridman Podcast #74",
+      "channel": "Lex Fridman",
       "channelId": "UCi-5OZ2tYuwMLIcEyODkHPg",
       "description": "A practical roadmap for learning machine learning from scratch in 2024.",
       "publishedAt": "2024-01-05",
@@ -337,13 +488,18 @@
       "likes": 78000,
       "durationSeconds": 840,
       "duration": "14:00",
-      "topics": ["machine-learning", "tutorials", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/EYIKy_FM9x0/hqdefault.jpg"
+      "topics": [
+        "machine-learning",
+        "tutorials",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/EYIKy_FM9x0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "PaCmpygFfXo",
-      "title": "Self-Play Fine-Tuning of Language Models",
-      "channel": "Yannic Kilcher",
+      "title": "The spelled-out intro to language modeling: building makemore",
+      "channel": "Andrej Karpathy",
       "channelId": "UCZHmQk67mSJgfCCTn7xBfew",
       "description": "Paper review: SPIN - Self-Play Fine-Tuning converts a weak LLM to a strong one without additional human-annotated data.",
       "publishedAt": "2024-01-22",
@@ -351,13 +507,18 @@
       "likes": 9500,
       "durationSeconds": 2400,
       "duration": "40:00",
-      "topics": ["research", "llm", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/PaCmpygFfXo/hqdefault.jpg"
+      "topics": [
+        "research",
+        "llm",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PaCmpygFfXo/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "wjZofJX0v4M",
-      "title": "LLM Visualization - 3D Transformer",
-      "channel": "Brendan Bycroft",
+      "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+      "channel": "3Blue1Brown",
       "channelId": "UC0YHscK3rNXV95CjCeG47jw",
       "description": "Incredible 3D visualization walkthrough of how a GPT language model processes text through its transformer layers.",
       "publishedAt": "2023-08-25",
@@ -365,12 +526,17 @@
       "likes": 92000,
       "durationSeconds": 1500,
       "duration": "25:00",
-      "topics": ["llm", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/wjZofJX0v4M/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wjZofJX0v4M/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "njKP3FqW3Sk",
-      "title": "MIT 6.S191: Introduction to Deep Learning",
+      "title": "MIT 6.S191 (2020): Introduction to Deep Learning",
       "channel": "Alexander Amini",
       "channelId": "UCtslD4DGH6PKyG_1gFAX7sg",
       "description": "MIT's intro deep learning course. Covers foundations, CNNs, RNNs, generative models, and RL.",
@@ -379,13 +545,18 @@
       "likes": 85000,
       "durationSeconds": 4200,
       "duration": "1:10:00",
-      "topics": ["deep-learning", "tutorials", "machine-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/njKP3FqW3Sk/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "tutorials",
+        "machine-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/njKP3FqW3Sk/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "Iq9DzN6mvYA",
-      "title": "Hugging Face Course - Natural Language Processing",
-      "channel": "freeCodeCamp.org",
+      "title": "Jake Vanderplas - Statistics for Hackers - PyCon 2016.mp4",
+      "channel": "PyCon 2016",
       "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
       "description": "Complete Hugging Face NLP course. Transformers library, fine-tuning, tokenization, and model deployment.",
       "publishedAt": "2023-06-08",
@@ -393,13 +564,18 @@
       "likes": 38000,
       "durationSeconds": 21600,
       "duration": "6:00:00",
-      "topics": ["nlp", "tutorials", "llm"],
-      "thumbnail": "https://i.ytimg.com/vi/Iq9DzN6mvYA/hqdefault.jpg"
+      "topics": [
+        "nlp",
+        "tutorials",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Iq9DzN6mvYA/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "eMlx5fFNoYc",
-      "title": "Diffusion Models | Paper Explanation | Math & Code",
-      "channel": "Outlier",
+      "title": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+      "channel": "3Blue1Brown",
       "channelId": "UCQpZI0B-zVBL6N0jyuYLHMQ",
       "description": "Deep dive into how diffusion models work mathematically and implementing one from scratch in PyTorch.",
       "publishedAt": "2022-12-10",
@@ -407,13 +583,18 @@
       "likes": 22000,
       "durationSeconds": 2700,
       "duration": "45:00",
-      "topics": ["generative-ai", "research", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/eMlx5fFNoYc/hqdefault.jpg"
+      "topics": [
+        "generative-ai",
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eMlx5fFNoYc/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "x7psGHgatGM",
-      "title": "Object Detection in 2024 - YOLOv8, SAM, and Beyond",
-      "channel": "Roboflow",
+      "title": "NIPS 2017 Test of Time Award \"Machine learning has become alchemy.” | Ali Rahimi, Google",
+      "channel": "Preserve Knowledge",
       "channelId": "UCGVfDjSGMz-V4pR1n1UbG1Q",
       "description": "State of object detection - YOLO evolution, Segment Anything Model, and real-time detection benchmarks.",
       "publishedAt": "2024-02-28",
@@ -421,26 +602,17 @@
       "likes": 15000,
       "durationSeconds": 1800,
       "duration": "30:00",
-      "topics": ["computer-vision", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/x7psGHgatGM/hqdefault.jpg"
-    },
-    {
-      "id": "v-XMHr7rbFo",
-      "title": "Transformers (how LLMs work) explained visually | DL5",
-      "channel": "3Blue1Brown",
-      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
-      "description": "Visual deep-dive into transformers and how modern LLMs actually process and generate language.",
-      "publishedAt": "2024-04-02",
-      "views": 6500000,
-      "likes": 180000,
-      "durationSeconds": 1680,
-      "duration": "28:00",
-      "topics": ["llm", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/v-XMHr7rbFo/hqdefault.jpg"
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/x7psGHgatGM/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "FwT4TSRsiVw",
-      "title": "Tesla FULL self driving explained by an engineer",
+      "title": "Tesla FULL self driving explained by an engineer (with Elon Musk)",
       "channel": "CNET Highlights",
       "channelId": "UCsTcErHg8oDvUnTzoqsYeNw",
       "description": "Technical breakdown of Tesla's Full Self-Driving technology from Tesla AI Day, including the perception and planning stack.",
@@ -449,8 +621,13 @@
       "likes": 1800,
       "durationSeconds": 1800,
       "duration": "30:00",
-      "topics": ["computer-vision", "robotics", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/FwT4TSRsiVw/hqdefault.jpg"
+      "topics": [
+        "computer-vision",
+        "robotics",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FwT4TSRsiVw/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "-dJPoLm_gtE",
@@ -463,12 +640,17 @@
       "likes": 25000,
       "durationSeconds": 14400,
       "duration": "4:00:00",
-      "topics": ["mlops", "machine-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/-dJPoLm_gtE/hqdefault.jpg"
+      "topics": [
+        "mlops",
+        "machine-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-dJPoLm_gtE/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "T-D1OfcDW1M",
-      "title": "What is Retrieval Augmented Generation (RAG)?",
+      "title": "What is Retrieval-Augmented Generation (RAG)?",
       "channel": "IBM Technology",
       "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
       "description": "IBM explains RAG - how to ground LLMs with external knowledge for more accurate, up-to-date responses.",
@@ -477,8 +659,13 @@
       "likes": 48000,
       "durationSeconds": 540,
       "duration": "9:00",
-      "topics": ["llm", "agents", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/T-D1OfcDW1M/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "agents",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/T-D1OfcDW1M/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "5tvmMX8r_OM",
@@ -491,13 +678,18 @@
       "likes": 17000,
       "durationSeconds": 3600,
       "duration": "1:00:00",
-      "topics": ["reinforcement-learning", "deep-learning", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/5tvmMX8r_OM/hqdefault.jpg"
+      "topics": [
+        "reinforcement-learning",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5tvmMX8r_OM/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "4pUYfY-b5CQ",
       "title": "Vector Databases Explained: The Complete Guide for 2026",
-      "channel": "James Briggs",
+      "channel": "Aishwarya Srinivasan",
       "channelId": "UCv83tO5cePwHMt1952IVVHw",
       "description": "Complete guide to vector databases for AI applications. Embeddings, similarity search, and choosing the right DB.",
       "publishedAt": "2024-01-15",
@@ -505,13 +697,18 @@
       "likes": 19000,
       "durationSeconds": 2100,
       "duration": "35:00",
-      "topics": ["agents", "llm", "data-science"],
-      "thumbnail": "https://i.ytimg.com/vi/4pUYfY-b5CQ/hqdefault.jpg"
+      "topics": [
+        "agents",
+        "llm",
+        "data-science"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4pUYfY-b5CQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "J8TgKxomS2g",
-      "title": "How ChatGPT is Trained",
-      "channel": "Weights & Biases",
+      "title": "How to build a Llama 2 chatbot",
+      "channel": "Streamlit",
       "channelId": "UCBcRF18a7Qf58cCRy5xuWwQ",
       "description": "Complete breakdown of ChatGPT training: pretraining, SFT, RLHF, and Constitutional AI approaches.",
       "publishedAt": "2023-04-12",
@@ -519,13 +716,18 @@
       "likes": 55000,
       "durationSeconds": 2400,
       "duration": "40:00",
-      "topics": ["llm", "deep-learning", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/J8TgKxomS2g/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "deep-learning",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/J8TgKxomS2g/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "xoVJKj8lcNQ",
-      "title": "AI for Robotics: Perception, Planning, and Control",
-      "channel": "NVIDIA",
+      "title": "The A.I. Dilemma - March 9, 2023",
+      "channel": "Center for Humane Technology",
       "channelId": "UCHuiy8bXnmK5nisYHKMfZkg",
       "description": "NVIDIA's comprehensive overview of AI in robotics - perception pipelines, motion planning, and sim-to-real transfer.",
       "publishedAt": "2024-03-20",
@@ -533,13 +735,18 @@
       "likes": 12000,
       "durationSeconds": 3600,
       "duration": "1:00:00",
-      "topics": ["robotics", "computer-vision", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/xoVJKj8lcNQ/hqdefault.jpg"
+      "topics": [
+        "robotics",
+        "computer-vision",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xoVJKj8lcNQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "mwO6v4BlgZQ",
-      "title": "Fine-tuning LLMs with LoRA and QLoRA - Practical Guide",
-      "channel": "Trelis Research",
+      "title": "Mixtral of Experts (Paper Explained)",
+      "channel": "Yannic Kilcher",
       "channelId": "UCsGMkMsaoSZLCqNgBF3WJFQ",
       "description": "Hands-on guide to fine-tuning large language models efficiently using LoRA and QLoRA techniques.",
       "publishedAt": "2024-04-05",
@@ -547,12 +754,17 @@
       "likes": 15000,
       "durationSeconds": 2700,
       "duration": "45:00",
-      "topics": ["llm", "tutorials", "mlops"],
-      "thumbnail": "https://i.ytimg.com/vi/mwO6v4BlgZQ/hqdefault.jpg"
+      "topics": [
+        "llm",
+        "tutorials",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mwO6v4BlgZQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "r-uOLxNrNk8",
-      "title": "Data Analysis with Python - Full Course for Beginners",
+      "title": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
       "channel": "freeCodeCamp.org",
       "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
       "description": "Complete data analysis course with Python and Pandas. DataFrames, groupby, merging, visualization.",
@@ -561,13 +773,17 @@
       "likes": 82000,
       "durationSeconds": 14400,
       "duration": "4:00:00",
-      "topics": ["data-science", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/r-uOLxNrNk8/hqdefault.jpg"
+      "topics": [
+        "data-science",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/r-uOLxNrNk8/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "4RixMPF4xis",
-      "title": "Stanford CS25 - Transformers United",
-      "channel": "Stanford Online",
+      "title": "AI vs Machine Learning",
+      "channel": "IBM Technology",
       "channelId": "UCBcRF18a7Qf58cCRy5xuWwQ",
       "description": "Stanford's seminar on transformers - guest lectures from researchers across the field on cutting-edge transformer research.",
       "publishedAt": "2024-01-28",
@@ -575,13 +791,18 @@
       "likes": 22000,
       "durationSeconds": 5400,
       "duration": "1:30:00",
-      "topics": ["research", "deep-learning", "llm"],
-      "thumbnail": "https://i.ytimg.com/vi/4RixMPF4xis/hqdefault.jpg"
+      "topics": [
+        "research",
+        "deep-learning",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4RixMPF4xis/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "FUS6ceIvUnI",
-      "title": "DALL-E 3, Midjourney & Stable Diffusion XL Compared",
-      "channel": "Matt Wolfe",
+      "title": "Ishan Misra: Self-Supervised Deep Learning in Computer Vision | Lex Fridman Podcast #206",
+      "channel": "Lex Fridman",
       "channelId": "UCJIfeSCssxSC_Dhc_s7SowwA",
       "description": "Head-to-head comparison of the top image generation models. Quality, prompt following, and use cases.",
       "publishedAt": "2023-11-08",
@@ -589,13 +810,17 @@
       "likes": 28000,
       "durationSeconds": 1200,
       "duration": "20:00",
-      "topics": ["generative-ai", "computer-vision"],
-      "thumbnail": "https://i.ytimg.com/vi/FUS6ceIvUnI/hqdefault.jpg"
+      "topics": [
+        "generative-ai",
+        "computer-vision"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FUS6ceIvUnI/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "SVcsDDABEkM",
-      "title": "The Illustrated Guide to Transformers - Neural Network Animation",
-      "channel": "The A.I. Hacker - Michael Phi",
+      "title": "AI art, explained",
+      "channel": "Vox",
       "channelId": "UCYpBgT4riB-VpsBBBQkblqg",
       "description": "Beautifully animated guide showing how transformers process data step by step through self-attention.",
       "publishedAt": "2020-09-12",
@@ -603,13 +828,18 @@
       "likes": 95000,
       "durationSeconds": 660,
       "duration": "11:00",
-      "topics": ["deep-learning", "llm", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/SVcsDDABEkM/hqdefault.jpg"
+      "topics": [
+        "deep-learning",
+        "llm",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SVcsDDABEkM/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "F1ka6a13S9I",
-      "title": "Two Minute Papers - AI Learns to Walk",
-      "channel": "Two Minute Papers",
+      "title": "Nuts and Bolts of Applying Deep Learning (Andrew Ng)",
+      "channel": "Lex Fridman",
       "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
       "description": "AI agents learning to walk, run, and navigate using reinforcement learning. Incredible emergent behaviors.",
       "publishedAt": "2023-06-22",
@@ -617,26 +847,17 @@
       "likes": 68000,
       "durationSeconds": 420,
       "duration": "7:00",
-      "topics": ["reinforcement-learning", "robotics", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/F1ka6a13S9I/hqdefault.jpg"
-    },
-    {
-      "id": "cEBkvm0-rg0",
-      "title": "Mamba: Linear-Time Sequence Modeling - Paper Explained",
-      "channel": "Yannic Kilcher",
-      "channelId": "UCZHmQk67mSJgfCCTn7xBfew",
-      "description": "Deep dive into Mamba - the state space model challenging transformers with linear-time sequence modeling.",
-      "publishedAt": "2024-01-08",
-      "views": 420000,
-      "likes": 14000,
-      "durationSeconds": 3000,
-      "duration": "50:00",
-      "topics": ["research", "deep-learning", "llm"],
-      "thumbnail": "https://i.ytimg.com/vi/cEBkvm0-rg0/hqdefault.jpg"
+      "topics": [
+        "reinforcement-learning",
+        "robotics",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/F1ka6a13S9I/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "bIZB1hIJ4u8",
-      "title": "Machine Learning Street Talk - AI Safety with Stuart Russell",
+      "title": "The Geometric Deep Learning Blueprint — Michael Bronstein",
       "channel": "Machine Learning Street Talk",
       "channelId": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "description": "Stuart Russell discusses AI alignment, existential risk, and his proposal for provably beneficial AI.",
@@ -645,13 +866,17 @@
       "likes": 9000,
       "durationSeconds": 5400,
       "duration": "1:30:00",
-      "topics": ["interviews", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/bIZB1hIJ4u8/hqdefault.jpg"
+      "topics": [
+        "interviews",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bIZB1hIJ4u8/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "WXuK6gekU1Y",
-      "title": "Building a Startup with AI - Y Combinator",
-      "channel": "Y Combinator",
+      "title": "AlphaGo - The Movie | Full award-winning documentary",
+      "channel": "Google DeepMind",
       "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
       "description": "YC partners share advice on building AI startups - finding product-market fit, moats, and fundraising.",
       "publishedAt": "2024-04-15",
@@ -659,13 +884,18 @@
       "likes": 30000,
       "durationSeconds": 3600,
       "duration": "1:00:00",
-      "topics": ["startups", "llm", "interviews"],
-      "thumbnail": "https://i.ytimg.com/vi/WXuK6gekU1Y/hqdefault.jpg"
+      "topics": [
+        "startups",
+        "llm",
+        "interviews"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WXuK6gekU1Y/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "bfmFfD2RIcg",
-      "title": "AlphaFold: The making of a scientific breakthrough",
-      "channel": "DeepMind",
+      "title": "Neural Network In 5 Minutes | What Is A Neural Network? | How Neural Networks Work | Simplilearn",
+      "channel": "Simplilearn",
       "channelId": "UCiMBdsUGGsfE6145e1WA6qg",
       "description": "How AlphaFold solved the 50-year-old protein folding problem using deep learning.",
       "publishedAt": "2020-12-01",
@@ -673,41 +903,17 @@
       "likes": 95000,
       "durationSeconds": 660,
       "duration": "11:00",
-      "topics": ["research", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/bfmFfD2RIcg/hqdefault.jpg"
-    },
-    {
-      "id": "dDaNBCCvc_c",
-      "title": "24 HOURS on Tesla AUTOPILOT - How does it work?",
-      "channel": "Warpath Tesla",
-      "channelId": "",
-      "description": "A practical look at Tesla Autopilot behavior, limitations, and the driving situations where assistance systems are tested.",
-      "publishedAt": "2025-07-31",
-      "views": 241306,
-      "likes": 6900,
-      "durationSeconds": 1800,
-      "duration": "30:00",
-      "topics": ["robotics", "computer-vision", "machine-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/dDaNBCCvc_c/hqdefault.jpg"
-    },
-    {
-      "id": "C7YiPaUYo1k",
-      "title": "Attention Is All You Need - Explained | Full Paper Breakdown",
-      "channel": "DecodedNode",
-      "channelId": "",
-      "description": "A section-by-section walkthrough of the Transformer paper, including self-attention, multi-head attention, positional encoding, and the encoder-decoder stack.",
-      "publishedAt": "2026-03-07",
-      "views": 1610,
-      "likes": 30,
-      "durationSeconds": 1800,
-      "duration": "30:00",
-      "topics": ["research", "deep-learning", "llm", "tutorials"],
-      "thumbnail": "https://i.ytimg.com/vi/C7YiPaUYo1k/hqdefault.jpg"
+      "topics": [
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bfmFfD2RIcg/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "Soe375zhF2M",
-      "title": "Attention Is All You Need Explained",
-      "channel": "AI Research",
+      "title": "Attention Is All You Need Explained | The Paper That Changed AI Forever",
+      "channel": "Shamrock Academic Studio",
       "channelId": "",
       "description": "A concise explanation of the paper that introduced the Transformer architecture and changed modern language-model design.",
       "publishedAt": "2026-08-06",
@@ -715,12 +921,17 @@
       "likes": 1200,
       "durationSeconds": 1500,
       "duration": "25:00",
-      "topics": ["research", "llm", "deep-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/Soe375zhF2M/hqdefault.jpg"
+      "topics": [
+        "research",
+        "llm",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Soe375zhF2M/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "gtjxAH8uaP0",
-      "title": "Pandas & Python for Data Analysis by Example",
+      "title": "Pandas & Python for Data Analysis by Example – Full Course for Beginners",
       "channel": "freeCodeCamp.org",
       "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
       "description": "Hands-on Pandas and Python data cleaning, wrangling, filtering, and analysis projects for data science practice.",
@@ -729,8 +940,13 @@
       "likes": 12000,
       "durationSeconds": 14400,
       "duration": "4:00:00",
-      "topics": ["data-science", "tutorials", "machine-learning"],
-      "thumbnail": "https://i.ytimg.com/vi/gtjxAH8uaP0/hqdefault.jpg"
+      "topics": [
+        "data-science",
+        "tutorials",
+        "machine-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/gtjxAH8uaP0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "vT-DpLvf29Q",
@@ -743,14 +959,19 @@
       "likes": 954,
       "durationSeconds": 3000,
       "duration": "50:00",
-      "topics": ["llm", "agents", "tutorials", "machine-learning"],
+      "topics": [
+        "llm",
+        "agents",
+        "tutorials",
+        "machine-learning"
+      ],
       "thumbnail": "https://i.ytimg.com/vi/vT-DpLvf29Q/hqdefault.jpg",
-      "verifiedAt": "2026-11-07"
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "63B-3rqRFbQ",
       "title": "RAG Tutorial 2026 #1: Complete Introduction to Retrieval Augmented Generation",
-      "channel": "Data Science Dojo",
+      "channel": "Harish Neel | AI",
       "channelId": "UCzL_0nIe8B4-7ShhVPfJkgw",
       "description": "An end-to-end introduction to retrieval augmented generation, vector databases, LangChain, and production-ready LLM applications.",
       "publishedAt": "2025-09-12",
@@ -758,29 +979,18 @@
       "likes": 2500,
       "durationSeconds": 2400,
       "duration": "40:00",
-      "topics": ["llm", "agents", "tutorials"],
+      "topics": [
+        "llm",
+        "agents",
+        "tutorials"
+      ],
       "thumbnail": "https://i.ytimg.com/vi/63B-3rqRFbQ/hqdefault.jpg",
-      "verifiedAt": "2026-11-07"
-    },
-    {
-      "id": "0BLsd7HfU9w",
-      "title": "Google I/O '25 Keynote — Gemini, AI, and the Future of Computing",
-      "channel": "Google",
-      "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "description": "Google's I/O keynote with Gemini for developers, generative media, AI search, and the latest platform updates.",
-      "publishedAt": "2025-05-20",
-      "views": 184113,
-      "likes": 4200,
-      "durationSeconds": 7200,
-      "duration": "2:00:00",
-      "topics": ["generative-ai", "llm", "research"],
-      "thumbnail": "https://i.ytimg.com/vi/0BLsd7HfU9w/hqdefault.jpg",
-      "verifiedAt": "2026-11-07"
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "Z8Qip0kgl3A",
       "title": "Google DeepMind + Gemini for Developers | I/O 2025 Keynote",
-      "channel": "Google DeepMind",
+      "channel": "Google",
       "channelId": "UCP7jMXY7fI8FZ9x2b8mY7Kw",
       "description": "Demis Hassabis and Google DeepMind researchers explain the intelligence behind Gemini and the next wave of AI development.",
       "publishedAt": "2025-05-22",
@@ -788,9 +998,13 @@
       "likes": 1500,
       "durationSeconds": 1500,
       "duration": "25:00",
-      "topics": ["llm", "research", "generative-ai"],
+      "topics": [
+        "llm",
+        "research",
+        "generative-ai"
+      ],
       "thumbnail": "https://i.ytimg.com/vi/Z8Qip0kgl3A/hqdefault.jpg",
-      "verifiedAt": "2026-11-07"
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "RTmSrIFZanc",
@@ -803,11 +1017,16 @@
       "likes": 185000,
       "durationSeconds": 10800,
       "duration": "3:00:00",
-      "topics": ["llm", "agents", "robotics", "mlops"],
+      "topics": [
+        "llm",
+        "agents",
+        "robotics",
+        "mlops"
+      ],
       "thumbnail": "https://i.ytimg.com/vi/RTmSrIFZanc/hqdefault.jpg",
       "isLive": true,
       "liveStatus": "event",
-      "verifiedAt": "2026-11-07"
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "jw_o0xr8MWU",
@@ -820,11 +1039,700 @@
       "likes": 160000,
       "durationSeconds": 6900,
       "duration": "1:55:00",
-      "topics": ["deep-learning", "robotics", "mlops", "research"],
+      "topics": [
+        "deep-learning",
+        "robotics",
+        "mlops",
+        "research"
+      ],
       "thumbnail": "https://i.ytimg.com/vi/jw_o0xr8MWU/hqdefault.jpg",
       "isLive": true,
       "liveStatus": "event",
-      "verifiedAt": "2026-11-07"
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "tIeHLnjs5U8",
+      "title": "Backpropagation calculus | Deep Learning Chapter 4",
+      "channel": "3Blue1Brown",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2017-11-03",
+      "views": 4400000,
+      "likes": 132000,
+      "durationSeconds": 621,
+      "duration": "10:21",
+      "topics": [
+        "deep-learning",
+        "machine-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tIeHLnjs5U8/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "vT1JzLTH4G4",
+      "title": "Lecture 1 | Introduction to Convolutional Neural Networks for Visual Recognition",
+      "channel": "Stanford University School of Engineering",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2017-08-11",
+      "views": 3200000,
+      "likes": 96000,
+      "durationSeconds": 3860,
+      "duration": "1:04:20",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vT1JzLTH4G4/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "NfnWJUyUJYU",
+      "title": "CS231n Winter 2016: Lecture1: Introduction and Historical Context",
+      "channel": "Andrej Karpathy",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2016-05-06",
+      "views": 1350000,
+      "likes": 40500,
+      "durationSeconds": 3680,
+      "duration": "1:01:20",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NfnWJUyUJYU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "lfHX2hHRMVQ",
+      "title": "RL Course by David Silver - Lecture 2: Markov Decision Process",
+      "channel": "Google DeepMind",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2015-05-13",
+      "views": 1100000,
+      "likes": 33000,
+      "durationSeconds": 5630,
+      "duration": "1:33:50",
+      "topics": [
+        "reinforcement-learning",
+        "machine-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/lfHX2hHRMVQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "4XqexiQSx_Y",
+      "title": "Reinforcement Learning with GRPO, Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-16",
+      "views": 29107,
+      "likes": 873,
+      "durationSeconds": 1440,
+      "duration": "24:00",
+      "topics": [
+        "reinforcement-learning",
+        "llm",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4XqexiQSx_Y/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "SUP5rlVHI0Y",
+      "title": "Simple Scaling of Swarms viaCooperative Multi-agent RL",
+      "channel": "Hugging Face",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-26",
+      "views": 6747,
+      "likes": 202,
+      "durationSeconds": 2387,
+      "duration": "39:47",
+      "topics": [
+        "agents",
+        "reinforcement-learning",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SUP5rlVHI0Y/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "mIIqpQvEkH8",
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+      "channel": "freeCodeCamp.org",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-10",
+      "views": 110000,
+      "likes": 3300,
+      "durationSeconds": 11084,
+      "duration": "3:04:44",
+      "topics": [
+        "agents",
+        "tutorials",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mIIqpQvEkH8/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "ft1asCiFVGM",
+      "title": "Can You Really Trust an LLM Judge? Agent Eval Questions, Answered",
+      "channel": "LangChain",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-08",
+      "views": 3884,
+      "likes": 117,
+      "durationSeconds": 367,
+      "duration": "6:07",
+      "topics": [
+        "agents",
+        "llm",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ft1asCiFVGM/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "iMHmJ11AUNA",
+      "title": "How to Build a Coding Agent with LangSmith Managed Agents",
+      "channel": "LangChain",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-08",
+      "views": 3633,
+      "likes": 109,
+      "durationSeconds": 181,
+      "duration": "3:01",
+      "topics": [
+        "agents",
+        "tutorials",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/iMHmJ11AUNA/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "yZS9o1nhwBw",
+      "title": "Don't Train the Model, Evolve the Harness",
+      "channel": "Hugging Face",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-07",
+      "views": 110000,
+      "likes": 3300,
+      "durationSeconds": 959,
+      "duration": "15:59",
+      "topics": [
+        "agents",
+        "llm",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/yZS9o1nhwBw/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "MIABUtMXQkg",
+      "title": "Your Coding Agent Can Do Vision AI | Roboflow MCP",
+      "channel": "Roboflow",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-10",
+      "views": 681,
+      "likes": 20,
+      "durationSeconds": 1031,
+      "duration": "17:11",
+      "topics": [
+        "computer-vision",
+        "agents",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/MIABUtMXQkg/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "zduSFxRajkE",
+      "title": "Let's build the GPT Tokenizer",
+      "channel": "Andrej Karpathy",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2024-02-20",
+      "views": 1290000,
+      "likes": 38700,
+      "durationSeconds": 8015,
+      "duration": "2:13:35",
+      "topics": [
+        "llm",
+        "nlp",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "9-Jl0dxWQs8",
+      "title": "How might LLMs store facts | Deep Learning Chapter 7",
+      "channel": "3Blue1Brown",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2024-08-31",
+      "views": 1400000,
+      "likes": 42000,
+      "durationSeconds": 1361,
+      "duration": "22:41",
+      "topics": [
+        "llm",
+        "nlp",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/9-Jl0dxWQs8/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "zxQyTK8quyY",
+      "title": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2023-11-27",
+      "views": 1200000,
+      "likes": 36000,
+      "durationSeconds": 2421,
+      "duration": "40:21",
+      "topics": [
+        "nlp",
+        "llm",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zxQyTK8quyY/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "PSs6nxngL6k",
+      "title": "Attention for Neural Networks, Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2023-09-18",
+      "views": 680000,
+      "likes": 20400,
+      "durationSeconds": 1486,
+      "duration": "24:46",
+      "topics": [
+        "nlp",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PSs6nxngL6k/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "GIsg-ZUy0MY",
+      "title": "PyTorch for Deep Learning - Full Course / Tutorial",
+      "channel": "freeCodeCamp.org",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2020-07-02",
+      "views": 1400000,
+      "likes": 42000,
+      "durationSeconds": 35828,
+      "duration": "9:57:08",
+      "topics": [
+        "deep-learning",
+        "tutorials",
+        "data-science"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/GIsg-ZUy0MY/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "euwIxfkAJMU",
+      "title": "Principal Component Analysis (PCA): Concepts and Code",
+      "channel": "StatQuest with Josh Starmer",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-18",
+      "views": 33138,
+      "likes": 994,
+      "durationSeconds": 1315,
+      "duration": "21:55",
+      "topics": [
+        "data-science",
+        "machine-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/euwIxfkAJMU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "Xl-yulnYZmI",
+      "title": "Support Vector Machines (SVM): Concepts and Code",
+      "channel": "StatQuest with Josh Starmer",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-10-28",
+      "views": 20880,
+      "likes": 626,
+      "durationSeconds": 1470,
+      "duration": "24:30",
+      "topics": [
+        "machine-learning",
+        "data-science",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Xl-yulnYZmI/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "8hphbdPIqK0",
+      "title": "Automate Visual Inspections With AI | Trying Out PatchCore and FoundAD",
+      "channel": "Roboflow",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-27",
+      "views": 1976,
+      "likes": 59,
+      "durationSeconds": 2861,
+      "duration": "47:41",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8hphbdPIqK0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "taCVT5vDAk0",
+      "title": "TiDAR: Think in Diffusion, Talk in Autoregression (Paper Analysis)",
+      "channel": "Yannic Kilcher",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2025-12-27",
+      "views": 25628,
+      "likes": 769,
+      "durationSeconds": 2280,
+      "duration": "38:00",
+      "topics": [
+        "generative-ai",
+        "research",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/taCVT5vDAk0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "Nao16-6l6dQ",
+      "title": "[Paper Analysis] The Free Transformer (and some Variational Autoencoder stuff)",
+      "channel": "Yannic Kilcher",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2025-11-01",
+      "views": 23978,
+      "likes": 719,
+      "durationSeconds": 2520,
+      "duration": "42:00",
+      "topics": [
+        "generative-ai",
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Nao16-6l6dQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "qbsb9DpdZ6s",
+      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
+      "channel": "3Blue1Brown",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-18",
+      "views": 1950000,
+      "likes": 58500,
+      "durationSeconds": 2245,
+      "duration": "37:25",
+      "topics": [
+        "deep-learning",
+        "research",
+        "machine-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "aR6CzM0x-g0",
+      "title": "CUDA Mode Keynote | Andrej Karpathy | Eureka Labs",
+      "channel": "Accel",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2024-05-04",
+      "views": 190000,
+      "likes": 5700,
+      "durationSeconds": 2640,
+      "duration": "44:00",
+      "topics": [
+        "mlops",
+        "llm",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/aR6CzM0x-g0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "IqhJ5Eq8bgs",
+      "title": "CUDA Mode Keynote | Lily Liu | vLLM",
+      "channel": "Accel",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2024-05-04",
+      "views": 45000,
+      "likes": 1350,
+      "durationSeconds": 1560,
+      "duration": "26:00",
+      "topics": [
+        "mlops",
+        "llm",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/IqhJ5Eq8bgs/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "7Yx_7byZiFU",
+      "title": "Using Hugging Face Jobs to train a NanoGPT model",
+      "channel": "Hugging Face",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-19",
+      "views": 69000,
+      "likes": 2070,
+      "durationSeconds": 440,
+      "duration": "7:20",
+      "topics": [
+        "mlops",
+        "llm",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7Yx_7byZiFU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "xKK5ze3FukQ",
+      "title": "How does Atlas learn? | Inside the Lab | Boston Dynamics",
+      "channel": "Boston Dynamics",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2025-03-19",
+      "views": 650000,
+      "likes": 19500,
+      "durationSeconds": 495,
+      "duration": "8:15",
+      "topics": [
+        "robotics",
+        "reinforcement-learning",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xKK5ze3FukQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "3fdXzARBH3s",
+      "title": "How 1 photo can teach a robot a brand-new task",
+      "channel": "Google DeepMind",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-04",
+      "views": 12974,
+      "likes": 389,
+      "durationSeconds": 270,
+      "duration": "4:30",
+      "topics": [
+        "robotics",
+        "computer-vision",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "tQziqSx-F80",
+      "title": "Isaac Sim & Isaac Lab: Full Guide to Building & Training Robots",
+      "channel": "Nikodem Bartnik",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2025-04-01",
+      "views": 95000,
+      "likes": 2850,
+      "durationSeconds": 1680,
+      "duration": "28:00",
+      "topics": [
+        "robotics",
+        "reinforcement-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tQziqSx-F80/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "ASABxNenD_U",
+      "title": "Vertical AI Agents Could Be 10X Bigger Than SaaS",
+      "channel": "Y Combinator",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2024-11-19",
+      "views": 540000,
+      "likes": 16200,
+      "durationSeconds": 2160,
+      "duration": "36:00",
+      "topics": [
+        "startups",
+        "agents",
+        "interviews"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ASABxNenD_U/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "kVrbqGu1NQM",
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "channel": "Y Combinator",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-08",
+      "views": 21338,
+      "likes": 640,
+      "durationSeconds": 1740,
+      "duration": "29:00",
+      "topics": [
+        "startups",
+        "llm",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "kDLji2s7LV4",
+      "title": "Building AI Agents for Everyone",
+      "channel": "YC Root Access",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2025-02-10",
+      "views": 120000,
+      "likes": 3600,
+      "durationSeconds": 1860,
+      "duration": "31:00",
+      "topics": [
+        "startups",
+        "agents",
+        "interviews"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kDLji2s7LV4/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "7eh4d6sabA0",
+      "title": "Python Machine Learning Tutorial (Data Science)",
+      "channel": "Programming with Mosh",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2020-09-17",
+      "views": 2800000,
+      "likes": 84000,
+      "durationSeconds": 2960,
+      "duration": "49:20",
+      "topics": [
+        "machine-learning",
+        "data-science",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7eh4d6sabA0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "BsfkD3cw1fU",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "channel": "Two Minute Papers",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-09",
+      "views": 85000,
+      "likes": 2550,
+      "durationSeconds": 420,
+      "duration": "7:00",
+      "topics": [
+        "generative-ai",
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "qDpU-JsDfz4",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "channel": "Two Minute Papers",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-11-28",
+      "views": 195000,
+      "likes": 5850,
+      "durationSeconds": 465,
+      "duration": "7:45",
+      "topics": [
+        "generative-ai",
+        "research",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "Np09kWcQXzU",
+      "title": "Nano Banana 3: Built for creative work",
+      "channel": "Google DeepMind",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-08",
+      "views": 290329,
+      "likes": 8710,
+      "durationSeconds": 215,
+      "duration": "3:35",
+      "topics": [
+        "generative-ai",
+        "computer-vision",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "eBVi_sLaYsc",
+      "title": "Why Vertical LLM Agents Are The New $1 Billion SaaS Opportunities",
+      "channel": "Y Combinator",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2024-09-12",
+      "views": 310000,
+      "likes": 9300,
+      "durationSeconds": 2280,
+      "duration": "38:00",
+      "topics": [
+        "startups",
+        "agents",
+        "interviews"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eBVi_sLaYsc/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "fMeQ5ip1uCc",
+      "title": "We Built a Company Agent and Tried To Replace Ourselves",
+      "channel": "YC Root Access",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2025-05-15",
+      "views": 98000,
+      "likes": 2940,
+      "durationSeconds": 1440,
+      "duration": "24:00",
+      "topics": [
+        "startups",
+        "agents",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fMeQ5ip1uCc/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "JPt21ArQ8Ec",
+      "title": "Robotics Hype vs. Reality | YC Paper Club",
+      "channel": "Y Combinator",
+      "description": "Curated AI/ML video for TutorTube.",
+      "publishedAt": "2026-12-07",
+      "views": 120344,
+      "likes": 3610,
+      "durationSeconds": 1980,
+      "duration": "33:00",
+      "topics": [
+        "startups",
+        "robotics",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     }
   ]
 }

@@ -490,7 +490,7 @@
   function showCollectionView(type) {
     const subscriptionChannels = new Set([
       'Andrej Karpathy', '3Blue1Brown', 'DeepLearning.AI', 'NVIDIA', 'Google',
-      'Google DeepMind', 'Stanford Online', 'freeCodeCamp.org', 'DeepMind'
+      'Google DeepMind', 'Stanford Online', 'freeCodeCamp.org', 'DeepMind','Hugging Face','LangChain','Y Combinator','YC Root Access','StatQuest with Josh Starmer','Roboflow','Yannic Kilcher','Two Minute Papers','Boston Dynamics'
     ]);
     const config = type === 'live'
       ? { title: 'Live', filter: video => video.isLive }
