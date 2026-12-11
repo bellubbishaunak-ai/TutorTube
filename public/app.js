@@ -188,7 +188,7 @@
           ${video.isLive ? '<span class="card-live-badge">LIVE EVENT</span>' : ''}
           <img src="${video.thumbnail}" alt="${escapeHtml(video.title)}" loading="lazy" 
                onerror="this.src='data:image/svg+xml,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'320\\' height=\\'180\\' viewBox=\\'0 0 320 180\\'><rect fill=\\'%23272727\\' width=\\'320\\' height=\\'180\\'/><text fill=\\'%23666\\' font-family=\\'sans-serif\\' font-size=\\'14\\' x=\\'50%\\' y=\\'50%\\' text-anchor=\\'middle\\' dy=\\'.3em\\'>TutorTube</text></svg>'">
-          <span class="card-duration">${video.duration}</span>
+          ${(JSON.parse(localStorage.getItem('tutortube_notes')||'{}')[video.id]||'').trim()?'<span class="card-note-badge">✎ NOTE</span>':''}<span class="card-duration">${video.duration}</span>
           ${isWatched ? `<div class="card-progress" style="width:${progress}%"></div>` : ''}
           <button class="card-save-btn ${isSaved ? 'saved' : ''}" data-save="${video.id}" title="${isSaved ? 'Remove from Watch Later' : 'Add to Watch Later'}">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
@@ -196,9 +196,9 @@
             </svg>
           </button>
         </div>
-        <div class="card-body">
+        <div class="card-body"><span class="channel-avatar" style="background:#${['e11d48','2563eb','059669','d97706','7c3aed','0891b2'][(video.channel||'T').length%6]}">${escapeHtml(((video.channel||'T').trim()[0]||'T').toUpperCase())}</span><div class="card-details">
           <h3 class="card-title">${escapeHtml(video.title)}</h3>
-          <div class="card-channel">${escapeHtml(video.channel)}</div>
+          <div class="card-channel"><span>${escapeHtml(video.channel)}</span><span class="verified-mark">&#10003;</span></div>
           <div class="card-meta">
             <span>${formatViews(video.views)} views</span>
             <span class="meta-dot"></span>
@@ -271,7 +271,7 @@
     els.playerSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
     // Update document title
-    document.title = `${video.title} — TutorTube`;
+    document.title = `${video.title} — TutorTube`; if(window.__ttOpenNp)window.__ttOpenNp(video);
   }
 
   // ===== No-noise video context =====
@@ -395,7 +395,7 @@
   function closePlayer() {
     els.videoPlayer.src = '';
     els.playerSection.style.display = 'none';
-    state.currentVideo = null;
+    state.currentVideo = null; if(window.__ttCloseNp)window.__ttCloseNp();
     document.title = 'TutorTube — Learn AI & ML';
   }
 
@@ -799,3 +799,5 @@
   // ===== Start =====
   document.addEventListener('DOMContentLoaded', init);
 })();
+
+(function(){const q=s=>document.querySelector(s),notes=JSON.parse(localStorage.getItem('tutortube_notes')||'{}');let cur=null,st='closed',tm=0;const pop=q('#notepadPopup'),dock=q('#notepadDockBtn'),ta=q('#popupNoteInput'),ttl=q('#notepadVideoTitle'),ch=q('#notepadVideoChannel'),meta=q('#notepadMetaCount'),stat=q('#popupSaveStatus'),hb=q('#headerNotepadBtn'),pb=q('#playerNotepadBtn');if(!pop)return;function upd(t){const n=Object.keys(notes).filter(k=>k!=='_sp'&&notes[k].trim()).length;meta.textContent=t.length+' chars · '+n+' saved';}function set(s){st=s;pop.hidden=s!=='open';dock.hidden=s!=='minimized';if(pb)pb.classList.toggle('active',s==='open');const k=cur?cur.id:'_sp';ttl.textContent=cur?cur.title:'Study Scratchpad';ch.textContent=cur?(cur.channel+' · '+(cur.duration||'')):'Click any video for per-video notes';ta.value=notes[k]||'';upd(ta.value);}window.__ttOpenNp=v=>{cur=v;set('open');};window.__ttCloseNp=()=>{cur=null;if(st==='open')set('minimized');};ta.addEventListener('input',()=>{const k=cur?cur.id:'_sp',v=ta.value;if(v.trim())notes[k]=v;else delete notes[k];localStorage.setItem('tutortube_notes',JSON.stringify(notes));stat.textContent='Saved ✓';upd(v);clearTimeout(tm);tm=setTimeout(()=>stat.textContent='Auto-saved',1200);});pop.addEventListener('click',e=>{const b=e.target.closest('[data-snippet]');if(!b)return;const s=ta.selectionStart||0,d=ta.selectionEnd||0,nlc=String.fromCharCode(10),p=s>0&&ta.value[s-1]!==nlc?nlc:'',sn=b.dataset.snippet;ta.value=ta.value.slice(0,s)+p+sn+ta.value.slice(d);ta.setSelectionRange(s+p.length+sn.length,s+p.length+sn.length);ta.focus();ta.dispatchEvent(new Event('input'));});q('#notepadMinimizeBtn').onclick=()=>set('minimized');q('#notepadCloseBtn').onclick=()=>set('closed');dock.onclick=()=>set('open');if(hb)hb.onclick=()=>set(st==='open'?'minimized':'open');if(pb)pb.onclick=()=>set(st==='open'?'minimized':'open');q('#notepadCopyBtn').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(ta.value||'').catch(()=>{});q('#notepadExportBtn').onclick=()=>{const k=cur?cur.id:'_sp',md=(cur?['# '+cur.title,'Creator: '+cur.channel,'YouTube: https://www.youtube.com/watch?v='+cur.id,'',notes[k]||'']:['# TutorTube Notes','',notes[k]||'']).join(String.fromCharCode(10));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));a.download=(cur?'tutortube-'+cur.id:'tutortube-notes')+'.md';a.click();};document.addEventListener('keydown',e=>{const t=document.activeElement&&document.activeElement.tagName;if((e.key==='n'||e.key==='N')&&t!=='INPUT'&&t!=='TEXTAREA'){e.preventDefault();set(st==='open'?'minimized':'open');}if(e.key==='Escape'&&st==='open')set('minimized');});})();

@@ -60,8 +60,7 @@ app.get('/api/videos', (req, res) => {
     let videos = [...(data.videos || [])];
 
     const currentPage = Math.max(1, parseInt(page, 10) || 1);
-    const pageLimit = Math.min(
-      100,
+    const pageLimit = Math.min(1000,
       Math.max(1, parseInt(limit, 10) || 30)
     );
 

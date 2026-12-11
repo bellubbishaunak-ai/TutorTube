@@ -1733,6 +1733,234 @@
       ],
       "thumbnail": "https://i.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg",
       "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "GlYgs6v2YfU",
+      "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
+      "channel": "3Blue1Brown",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "description": "Information-theoretic derivation connecting cross-entropy loss, KL divergence, and lossless compression in neural networks.",
+      "publishedAt": "2026-08-05",
+      "views": 1010000,
+      "likes": 44000,
+      "durationSeconds": 2031,
+      "duration": "33:51",
+      "topics": [
+        "deep-learning",
+        "llm",
+        "machine-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/GlYgs6v2YfU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "Nbwv5wHQoj0",
+      "title": "The last IMO problem AI could not solve",
+      "channel": "3Blue1Brown",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "description": "Exploring frontier mathematical reasoning, IMO problems, and where current AI reasoning models succeed or hit limits.",
+      "publishedAt": "2026-10-12",
+      "views": 3200000,
+      "likes": 112000,
+      "durationSeconds": 3116,
+      "duration": "51:56",
+      "topics": [
+        "research",
+        "deep-learning",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Nbwv5wHQoj0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "2FaI2Fen1mQ",
+      "title": "The GELU, SiLU and SwiGLU activation functions, clearly explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "channelId": "UCtYLUTtgS3k1Fg4y5tAhLbw",
+      "description": "Intuitive math and visual comparison of GELU, SiLU, and gated SwiGLU activations used inside modern Transformer LLMs.",
+      "publishedAt": "2026-09-20",
+      "views": 48000,
+      "likes": 2100,
+      "durationSeconds": 1120,
+      "duration": "18:40",
+      "topics": [
+        "deep-learning",
+        "llm",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2FaI2Fen1mQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "9F9x3MufdMQ",
+      "title": "DeepSeek Harness (DSH) EXPLAINED | Everything Is a Plugin",
+      "channel": "Hugging Face",
+      "channelId": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "description": "Architecture breakdown of DeepSeek Harness (DSH) and modular plugin tooling for reliable agentic coding workflows.",
+      "publishedAt": "2026-11-12",
+      "views": 34000,
+      "likes": 1450,
+      "durationSeconds": 1140,
+      "duration": "19:00",
+      "topics": [
+        "agents",
+        "llm",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/9F9x3MufdMQ/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "mjCzwfAA7uo",
+      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+      "channel": "Hugging Face",
+      "channelId": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "description": "Research discussion on idea basins, exploration strategies, and multi-step hypothesis search in autonomous AI agents.",
+      "publishedAt": "2026-12-01",
+      "views": 12000,
+      "likes": 540,
+      "durationSeconds": 2180,
+      "duration": "36:20",
+      "topics": [
+        "agents",
+        "research",
+        "reinforcement-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mjCzwfAA7uo/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "eCgau90RSq0",
+      "title": "Orange’s Agent Stack: Trusted Foundations, Evals, and Governance | Interrupt London",
+      "channel": "LangChain",
+      "channelId": "UCC-lyoTfSrcJzA1ab3APAgw",
+      "description": "Enterprise engineering case study on agent governance, reliability guardrails, and production evaluation pipelines.",
+      "publishedAt": "2026-12-08",
+      "views": 2288,
+      "likes": 120,
+      "durationSeconds": 1229,
+      "duration": "20:29",
+      "topics": [
+        "agents",
+        "mlops",
+        "startups"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eCgau90RSq0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "vbelr33jL_A",
+      "title": "Anomaly Detection: Catch Visual Defects with AI",
+      "channel": "Roboflow",
+      "channelId": "UCUlRrGpNRT5jbiV8h5Q_4Fg",
+      "description": "Hands-on computer vision tutorial detecting visual anomalies and manufacturing defects with zero-defect reference images.",
+      "publishedAt": "2026-11-05",
+      "views": 1693,
+      "likes": 95,
+      "durationSeconds": 352,
+      "duration": "5:52",
+      "topics": [
+        "computer-vision",
+        "machine-learning",
+        "tutorials"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vbelr33jL_A/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "OMJP67YRNXc",
+      "title": "CellGemma: Simulating how cells respond to drugs",
+      "channel": "Google DeepMind",
+      "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "description": "Google DeepMind showcases CellGemma, modeling single-cell biological responses to therapeutic drug perturbations.",
+      "publishedAt": "2026-12-01",
+      "views": 192557,
+      "likes": 5600,
+      "durationSeconds": 360,
+      "duration": "6:00",
+      "topics": [
+        "research",
+        "generative-ai",
+        "deep-learning"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "FORdPIWOH5k",
+      "title": "Is Gemini our path to AGI?",
+      "channel": "Google DeepMind",
+      "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "description": "Google DeepMind researchers discuss multimodal reasoning, scaling laws, and the path toward general intelligence.",
+      "publishedAt": "2026-11-22",
+      "views": 245000,
+      "likes": 7100,
+      "durationSeconds": 2400,
+      "duration": "40:00",
+      "topics": [
+        "interviews",
+        "llm",
+        "research"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FORdPIWOH5k/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "5tigibIvyFo",
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "channel": "freeCodeCamp.org",
+      "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "description": "Complete beginner project building an AI agent architecture from scratch for structured data and tool orchestration.",
+      "publishedAt": "2026-12-04",
+      "views": 320000,
+      "likes": 9800,
+      "durationSeconds": 2584,
+      "duration": "43:04",
+      "topics": [
+        "agents",
+        "tutorials",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5tigibIvyFo/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "78uR65ljtUU",
+      "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "channel": "Y Combinator",
+      "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "description": "AI founder interview on frontier model competition, inference economics, and building specialized AI startups.",
+      "publishedAt": "2026-11-29",
+      "views": 145000,
+      "likes": 4200,
+      "durationSeconds": 1920,
+      "duration": "32:00",
+      "topics": [
+        "startups",
+        "interviews",
+        "llm"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/78uR65ljtUU/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "B73FE9Pypt0",
+      "title": "How To Build The Future: Supabase",
+      "channel": "Y Combinator",
+      "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "description": "Y Combinator deep dive on scaling Postgres, developer platforms, and modern AI backend infrastructure with Supabase.",
+      "publishedAt": "2026-11-15",
+      "views": 185000,
+      "likes": 5100,
+      "durationSeconds": 2100,
+      "duration": "35:00",
+      "topics": [
+        "startups",
+        "interviews",
+        "mlops"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/B73FE9Pypt0/hqdefault.jpg",
+      "verifiedAt": "2026-12-11"
     }
   ]
 }
